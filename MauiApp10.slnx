@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="MauiApp10/Maui10.csproj">
+    <Deploy Solution="Debug|*" />
+  </Project>
+</Solution>

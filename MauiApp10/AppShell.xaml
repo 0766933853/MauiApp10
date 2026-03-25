@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<Shell
+    x:Class="MauiApp10.AppShell"
+    xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+    xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+    xmlns:local="clr-namespace:MauiApp10"
+    Title="MauiApp10">
+
+    <ShellContent
+        Title="Home"
+        ContentTemplate="{DataTemplate local:MainPage}"
+        Route="MainPage" />
+
+    <ShellContent
+        Title="forgetpassword"
+        ContentTemplate="{DataTemplate local:forgetpasssword}"
+        Route="forgetpassword" />
+
+    <ShellContent
+        Title="signup"
+        ContentTemplate="{DataTemplate local:signup}"
+        Route="signup" />
+    
+    <ShellContent
+        Title="Homepage"
+        ContentTemplate="{DataTemplate local:Homepage}"
+        Route="Homepage" />
+
+
+</Shell>
