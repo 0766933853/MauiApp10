@@ -7,7 +7,7 @@
     Title="MauiApp10">
 
     <ShellContent
-        Title="Home"
+        Title="MainPage"
         ContentTemplate="{DataTemplate local:MainPage}"
         Route="MainPage" />
 
@@ -25,6 +25,12 @@
         Title="Homepage"
         ContentTemplate="{DataTemplate local:Homepage}"
         Route="Homepage" />
+
+    <!--<ShellContent
+    Title="CreateAccount"
+    ContentTemplate="{DataTemplate local:CreateAccount}"
+    Route="CreateAccount" />-->
+
 
 
 </Shell>

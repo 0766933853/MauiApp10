@@ -1,4 +1,6 @@
-﻿namespace MauiApp10
+﻿using MauiApp10.ViewModel;
+
+namespace MauiApp10
 {
     public partial class MainPage : ContentPage
     {
@@ -7,6 +9,10 @@
         public MainPage()
         {
             InitializeComponent();
+
+            //Connecting our page to view model
+            BindingContext = new SaveClientDetails();
+           
         }
 
         private async void Button_Clicked(object sender, EventArgs e)
